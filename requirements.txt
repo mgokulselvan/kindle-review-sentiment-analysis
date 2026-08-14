@@ -1,0 +1,7 @@
+ipykernel
+pandas
+numpy
+nltk
+scikit-learn
+gensim
+tqdm
